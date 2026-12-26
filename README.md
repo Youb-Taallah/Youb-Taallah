@@ -1,4 +1,4 @@
-![Ayoub Taallah — Software engineering, AI agents, computer vision and full-stack development](banner.png)
+![Ayoub Taallah — Software engineering, AI agents, computer vision and full-stack development](assets/engineering-wave.png)
 
 I'm a final-year software engineering student at ISIMM. I specialize in **AI agents and computer vision**, with a focus on running models locally, exposing them through APIs, and building web interfaces around them.
 
